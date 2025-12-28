@@ -1,0 +1,77 @@
+.spa-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.spa-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    border-top: 4px solid #00cec9;
+    position: relative;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.spa-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.spa-icon-box {
+    font-size: 30px;
+    color: #00cec9;
+    margin-bottom: 10px;
+}
+
+.spa-info h3 {
+    margin: 0 0 5px 0;
+    color: #2d3436;
+    font-size: 18px;
+}
+
+.spa-info p {
+    color: #636e72;
+    font-size: 13px;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.spa-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    font-weight: 600;
+    color: #555;
+}
+
+.spa-actions {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.action-icon {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    opacity: 0.6;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.action-icon:hover {
+    opacity: 1;
+    transform: scale(1.2);
+}
+
+.edit {
+    color: #f39c12;
+}
+
+.delete {
+    color: #e74c3c;
+}

@@ -1,0 +1,189 @@
+[{
+  "_id": {
+    "$oid": "694af110a6b0222423aaf2de"
+  },
+  "user": {
+    "$oid": "693b4619e0057ca7c1aaf495"
+  },
+  "room": {
+    "$oid": "694913a02bbd29f5d13a4fa6"
+  },
+  "checkInDate": {
+    "$date": "2025-12-25T14:44:00.000Z"
+  },
+  "checkOutDate": {
+    "$date": "2026-01-22T14:44:00.000Z"
+  },
+  "totalAmount": 56000,
+  "status": "Completed",
+  "paymentStatus": "Paid",
+  "createdAt": {
+    "$date": "2025-12-23T19:44:16.219Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T07:43:29.798Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694b8fa59207bd24953f1611"
+  },
+  "user": {
+    "$oid": "694056af8cf9d4bd8346686a"
+  },
+  "room": {
+    "$oid": "694953a6f94cd72776cc9f65"
+  },
+  "checkInDate": {
+    "$date": "2026-01-09T21:00:00.000Z"
+  },
+  "checkOutDate": {
+    "$date": "2026-02-27T21:00:00.000Z"
+  },
+  "totalAmount": 1960000,
+  "status": "Completed",
+  "paymentStatus": "Paid",
+  "createdAt": {
+    "$date": "2025-12-24T07:00:53.122Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T07:37:47.707Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694b9d61b51d8f758afb5485"
+  },
+  "user": {
+    "$oid": "6948f3b6f9a608691b2b8777"
+  },
+  "room": {
+    "$oid": "694b9d22b51d8f758afb545f"
+  },
+  "checkInDate": {
+    "$date": "2025-12-25T07:59:00.000Z"
+  },
+  "checkOutDate": {
+    "$date": "2025-12-31T07:59:00.000Z"
+  },
+  "totalAmount": 115200,
+  "status": "Completed",
+  "paymentStatus": "Paid",
+  "createdAt": {
+    "$date": "2025-12-24T07:59:29.930Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T08:23:39.562Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694ba373b51d8f758afb558a"
+  },
+  "user": {
+    "$oid": "6948f3b6f9a608691b2b8777"
+  },
+  "room": {
+    "$oid": "694b9d22b51d8f758afb545f"
+  },
+  "checkInDate": {
+    "$date": "2026-01-31T08:24:00.000Z"
+  },
+  "checkOutDate": {
+    "$date": "2026-02-06T08:25:00.000Z"
+  },
+  "totalAmount": 116000,
+  "status": "Completed",
+  "paymentStatus": "Paid",
+  "createdAt": {
+    "$date": "2025-12-24T08:25:23.075Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T08:26:04.039Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694c4d86a520f0ba98802d7b"
+  },
+  "user": {
+    "$oid": "694c4543a520f0ba98802c29"
+  },
+  "room": {
+    "$oid": "694b9d22b51d8f758afb545f"
+  },
+  "checkInDate": {
+    "$date": "2026-01-02T00:00:00.000Z"
+  },
+  "checkOutDate": {
+    "$date": "2026-01-10T00:00:00.000Z"
+  },
+  "totalAmount": 400000,
+  "status": "Completed",
+  "paymentStatus": "Paid",
+  "createdAt": {
+    "$date": "2025-12-24T20:31:02.321Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T20:45:05.339Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694d91b1016b9b1ac978371b"
+  },
+  "user": {
+    "$oid": "694d8fc3c0fdf76b78308b95"
+  },
+  "room": {
+    "$oid": "694913a02bbd29f5d13a4fa6"
+  },
+  "checkInDate": {
+    "$date": "2026-01-22T23:33:00.000Z"
+  },
+  "checkOutDate": {
+    "$date": "2026-01-29T00:37:00.000Z"
+  },
+  "totalAmount": 12118,
+  "status": "Confirmed",
+  "paymentStatus": "Pending",
+  "createdAt": {
+    "$date": "2025-12-25T19:34:09.253Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-25T19:34:09.253Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694d9310af3aa7c6876f3118"
+  },
+  "user": {
+    "$oid": "694d8fc3c0fdf76b78308b95"
+  },
+  "room": {
+    "$oid": "694953a6f94cd72776cc9f65"
+  },
+  "checkInDate": {
+    "$date": "2026-01-04T21:39:00.000Z"
+  },
+  "checkOutDate": {
+    "$date": "2026-01-06T19:39:00.000Z"
+  },
+  "totalAmount": 46000,
+  "status": "Confirmed",
+  "paymentStatus": "Pending",
+  "createdAt": {
+    "$date": "2025-12-25T19:40:00.785Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-25T19:40:00.785Z"
+  },
+  "__v": 0
+}]

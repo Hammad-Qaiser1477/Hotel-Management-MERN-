@@ -1,0 +1,288 @@
+[{
+  "_id": {
+    "$oid": "693b4619e0057ca7c1aaf495"
+  },
+  "name": "Saba Naz",
+  "email": "sabanaz@gmail.com",
+  "password": "$2a$10$qjUkL6OhUNn0phYVwsvz9eCq42ZYmqRkPNAQ10o5QXPwN69WW7ygq",
+  "role": "Admin",
+  "createdAt": {
+    "$date": "2025-12-11T22:30:49.201Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T22:30:49.201Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693b4aabe0057ca7c1aaf49b"
+  },
+  "name": "Nosheen",
+  "email": "nosheen123@gmail.com",
+  "password": "$2a$10$YODttfO5eUJw7mee7Qt..OqXqyia9KgLvGdLrM0UeEsFxXkCiJ33i",
+  "role": "Receptionist",
+  "createdAt": {
+    "$date": "2025-12-11T22:50:19.931Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T22:50:19.931Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693dbfd2b53af32e47a65c09"
+  },
+  "name": "nosheen",
+  "email": "nosheen@gmail.com",
+  "password": "$2a$10$AqZrMd/uHAXpALFrawUuR..eWm0PLZr4mGjyI.nhmGFokmhj2vU2i",
+  "role": "Manager",
+  "createdAt": {
+    "$date": "2025-12-13T19:34:42.818Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-13T19:34:42.818Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694056af8cf9d4bd8346686a"
+  },
+  "name": "hammad",
+  "email": "hafizhammad696@gmail.com",
+  "password": "$2a$10$1F.XlZbfOenpB/6nwL6G2OagOgUPdBhCLKG/n.Rq1wNjcIBTsifdO",
+  "role": "Admin",
+  "createdAt": {
+    "$date": "2025-12-15T18:42:55.745Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-15T18:42:55.745Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6945ab2b845c47bae7217ff8"
+  },
+  "name": "Admin Bhai",
+  "email": "admin@example.com",
+  "password": "$2a$10$wqPK32DKcQJyKHJG8Y9Aq.rSMXUqtPLGmWzrqFUOnt4YTZW0QT.Wi",
+  "role": "Admin",
+  "createdAt": {
+    "$date": "2025-12-19T19:44:43.854Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-19T19:44:43.854Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6948f3b6f9a608691b2b8777"
+  },
+  "name": "Saad",
+  "email": "saad@gmail.com",
+  "password": "$2a$10$Dd5GEOfAERNIjn0N6bdnje7RcwYK0R4PKKKezESzuZSxD2cTJh9Zm",
+  "role": "Guest",
+  "createdAt": {
+    "$date": "2025-12-22T07:31:02.411Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-22T07:31:02.411Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6948f433f9a608691b2b877a"
+  },
+  "name": "hammad",
+  "email": "hammad@gmail.com",
+  "password": "$2a$10$ct1iI.f06SZsAtcBXazDGuPihgQYcDkj3.gHFxFF65gMWl.N.QlCy",
+  "role": "Guest",
+  "createdAt": {
+    "$date": "2025-12-22T07:33:07.183Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-22T07:33:07.183Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694c4543a520f0ba98802c29"
+  },
+  "name": "abce",
+  "email": "abce@gmail.com",
+  "password": "$2a$10$h0ZGHHfjPVnnbM6cTMAIru5l899LjV/O5KJuOpcyqp9j/3AVgAJhy",
+  "role": "Guest",
+  "createdAt": {
+    "$date": "2025-12-24T19:55:47.159Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T19:55:47.159Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694c4d2be31c2fc668996853"
+  },
+  "name": "Anas Saleem",
+  "email": "A@gmail.com",
+  "password": "$2a$10$OUybuHbVMMJGxsA/kPZGkeKYMAWzFryzf6xJxKj1UKR9f83CY.31q",
+  "role": "Manager",
+  "createdAt": {
+    "$date": "2025-12-24T20:29:31.804Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T20:29:31.804Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694c4da1e31c2fc668996867"
+  },
+  "name": "Anas Saleem",
+  "email": "Anas@gmail.com",
+  "password": "$2a$10$w02f714MsAQQtoh8dKuxN.xAHIj5yZZ6MjmZvMV/I5XIStSXqrbYy",
+  "role": "Manager",
+  "createdAt": {
+    "$date": "2025-12-24T20:31:29.969Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T20:31:29.969Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694c4e0ae31c2fc66899687c"
+  },
+  "name": "johnn Marj",
+  "email": "johnn@gmail.com",
+  "password": "$2a$10$R5kTb68jjxFirXKpTlXfoeifTu7lL6rIKS9Ecp7U.UJhRWGDGtpw6",
+  "role": "Receptionist",
+  "createdAt": {
+    "$date": "2025-12-24T20:33:14.643Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T21:07:59.234Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694c56865f3d687c8ea5f82e"
+  },
+  "name": "Mark",
+  "email": "mark@gmail.com",
+  "password": "$2a$10$9tTkzwjCVFUaUYk3/OgXAuQN6oI3Irj7ZJcavHrwG3hs2Ef3V6lIK",
+  "role": "Housekeeping",
+  "createdAt": {
+    "$date": "2025-12-24T21:09:26.104Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T21:24:22.952Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694c59e98583dcc0a16ce536"
+  },
+  "name": "Hafiz",
+  "email": "hafiz696@gmail.com",
+  "password": "$2a$10$bzHopwZHPkPxXg9EpzQjKebp2Li1crQuTpxyGdFQI6KUTS7/ioh1G",
+  "role": "Maintenance",
+  "createdAt": {
+    "$date": "2025-12-24T21:23:53.505Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T21:23:53.505Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694d7c6aa5b15a581e1b89ea"
+  },
+  "name": "admin",
+  "email": "admin@gmail.com",
+  "password": "$2a$10$vbN/fYsth5z6/x17QGKKxO0RcmZRb15hvkb8y2t65M5G3FD9hdkvO",
+  "role": "Admin",
+  "createdAt": {
+    "$date": "2025-12-25T18:03:22.927Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-25T18:03:22.927Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694d84ae752c63d207c3bb63"
+  },
+  "name": "Saba Naz",
+  "email": "sabanaz@gmal.com",
+  "password": "$2a$10$63oAvadC.Xho86tIf11PDe7k3Z1xt6bJ3tvu5aTVeg4Cp0D5jVN6u",
+  "role": "Guest",
+  "createdAt": {
+    "$date": "2025-12-25T18:38:38.847Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-25T18:38:38.847Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694d8fc3c0fdf76b78308b95"
+  },
+  "name": "Ammar Shehzad",
+  "email": "shahzadammar64@gmail.com",
+  "password": "123",
+  "role": "Guest",
+  "createdAt": {
+    "$date": "2025-12-25T19:25:55.622Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-25T19:25:55.622Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694d9354752c63d207c3bb6a"
+  },
+  "name": "sabanaz",
+  "email": "sabanazsaaz@gmail.com",
+  "password": "$2a$10$Hb9aHCDVjS7tn0fT8CnJU.XkZqKyAZ6ns5U0qkMjfAbi/8ZB2ESqu",
+  "role": "Guest",
+  "createdAt": {
+    "$date": "2025-12-25T19:41:08.682Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-25T19:41:08.682Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694db36a7012e20b3f015a4e"
+  },
+  "name": "Hafiz Hammad",
+  "email": "hafiz.hammad1.477149@gmail.com",
+  "password": "$2a$10$RqmCXp2SNgP9uSQ4asnjBeaJd8clOc9t29ixGghzYcPFK47mZ/dW.",
+  "role": "Guest",
+  "createdAt": {
+    "$date": "2025-12-25T21:58:02.174Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-25T21:58:02.174Z"
+  },
+  "__v": 0
+}]

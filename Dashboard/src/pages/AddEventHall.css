@@ -1,0 +1,115 @@
+/* --- Container --- */
+.form-container {
+    display: flex;
+    background-color: #f1f5f9;
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.form-content {
+    margin-left: 260px; /* Sidebar Width */
+    padding: 40px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* --- Form Card --- */
+.form-card {
+    background: white;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    width: 100%;
+    max-width: 600px;
+    border-top: 5px solid #8e44ad; /* Purple Accent */
+}
+
+.form-card h2 {
+    margin-top: 0;
+    color: #2c3e50;
+    border-bottom: 2px solid #f1f5f9;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+    font-size: 22px;
+}
+
+/* --- Inputs --- */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #34495e;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.form-group input, 
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dfe6e9;
+    border-radius: 6px;
+    font-size: 15px;
+    color: #2d3436;
+    background-color: #fff;
+    box-sizing: border-box; /* Important padding fix */
+    transition: all 0.3s;
+}
+
+.form-group input:focus, 
+.form-group textarea:focus {
+    border-color: #8e44ad;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(142, 68, 173, 0.1);
+}
+
+/* --- Buttons --- */
+.form-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    border-top: 1px solid #f1f5f9;
+    padding-top: 20px;
+}
+
+.submit-btn {
+    flex: 2;
+    background-color: #8e44ad; /* Purple */
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.submit-btn:hover { background-color: #732d91; }
+
+.cancel-btn {
+    flex: 1;
+    background-color: #ecf0f1;
+    color: #7f8c8d;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.cancel-btn:hover { background-color: #bdc3c7; color: #2c3e50; }

@@ -1,0 +1,48 @@
+/* --- Badges for Roles --- */
+.badge-role {
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    display: inline-block;
+    text-align: center;
+}
+
+.role-manager { background-color: #34495e; color: #fff; }        /* Dark Blue */
+.role-receptionist { background-color: #9b59b6; color: #fff; }   /* Purple */
+.role-chef { background-color: #e67e22; color: #fff; }           /* Orange */
+.role-housekeeping { background-color: #16a085; color: #fff; }   /* Teal */
+.role-security { background-color: #7f8c8d; color: #fff; }       /* Grey */
+.role-waiter { background-color: #f1c40f; color: #000; }         /* Yellow */
+
+/* --- Badges for Shifts --- */
+.badge-shift {
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    border: 1px solid #eee;
+    display: inline-block;
+    text-align: center;
+}
+
+.shift-morning { background-color: #fffde7; color: #fbc02d; border-color: #fbc02d; }
+.shift-evening { background-color: #fff3e0; color: #e67e22; border-color: #e67e22; }
+.shift-night { background-color: #e8eaf6; color: #3f51b5; border-color: #3f51b5; }
+
+/* --- Action Icons --- */
+.action-icon {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    opacity: 0.7;
+    transition: transform 0.2s, opacity 0.2s;
+    margin-right: 8px;
+}
+
+.action-icon:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}

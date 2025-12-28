@@ -1,0 +1,133 @@
+[{
+  "_id": {
+    "$oid": "693bc84288f540bccf15ae8d"
+  },
+  "name": "Hunain Bhai",
+  "age": 19,
+  "email": "bhai@gmail.com",
+  "contact": "478984573",
+  "designation": "Manager",
+  "salary": "200000",
+  "leave_balance": "5",
+  "createdAt": {
+    "$date": "2025-12-12T07:46:10.311Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-12T07:46:10.311Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693c79d1263abdadf1515053"
+  },
+  "name": "Hammad Qaiser",
+  "age": 23,
+  "email": "hafizhammad696@gmail.com",
+  "contact": "2678623438762",
+  "designation": "Manager",
+  "salary": "12312",
+  "leave_balance": "8",
+  "createdAt": {
+    "$date": "2025-12-12T20:23:45.187Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-12T20:23:45.187Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693c7df0263abdadf15150a0"
+  },
+  "name": "Grocery",
+  "age": 34,
+  "email": "hafizhammad606@gmail.com",
+  "contact": "2678623438762",
+  "designation": "Manager",
+  "salary": "222222",
+  "leave_balance": "22",
+  "createdAt": {
+    "$date": "2025-12-12T20:41:20.793Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-12T20:41:20.793Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693c7f8c263abdadf15150a9"
+  },
+  "name": "Ebad",
+  "age": 22,
+  "email": "ebad@gmail.com",
+  "contact": "7858578",
+  "designation": "clerk",
+  "salary": "7777",
+  "leave_balance": "7",
+  "createdAt": {
+    "$date": "2025-12-12T20:48:12.306Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-12T20:48:12.306Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693c80be263abdadf15150b0"
+  },
+  "name": "hamza",
+  "age": 12,
+  "email": "hamza@gmail.com",
+  "contact": "2423215",
+  "designation": "manager",
+  "salary": "46896239",
+  "leave_balance": "21",
+  "createdAt": {
+    "$date": "2025-12-12T20:53:18.110Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-12T20:53:18.110Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693c8101263abdadf15150b3"
+  },
+  "name": "hamza",
+  "age": 11,
+  "email": "hafizhammad96@gmail.com",
+  "contact": "2678623438762",
+  "designation": "manager",
+  "salary": "1233121",
+  "leave_balance": "22",
+  "createdAt": {
+    "$date": "2025-12-12T20:54:25.996Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-12T20:54:25.996Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "693c8326263abdadf15150bb"
+  },
+  "name": "huzaifa",
+  "age": 22,
+  "email": "hafizhammad66@gmail.com",
+  "contact": "2678623438762",
+  "designation": "Manager",
+  "salary": "13123",
+  "leave_balance": "22",
+  "createdAt": {
+    "$date": "2025-12-12T21:03:34.712Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-12T21:03:34.712Z"
+  },
+  "__v": 0
+}]

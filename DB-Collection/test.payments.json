@@ -1,0 +1,308 @@
+[{
+  "_id": {
+    "$oid": "6949b3d74d08f1ff74640826"
+  },
+  "user": {
+    "$oid": "6948f433f9a608691b2b877a"
+  },
+  "bookingId": {
+    "$oid": "694913e62bbd29f5d13a4fb7"
+  },
+  "amount": 999,
+  "type": "Room Charge",
+  "method": "Cash",
+  "status": "Success",
+  "createdAt": {
+    "$date": "2025-12-22T21:10:47.288Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T09:46:15.771Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694ade93526b6eea98d19814"
+  },
+  "user": {
+    "$oid": "6948f433f9a608691b2b877a"
+  },
+  "bookingId": {
+    "$oid": "694913e62bbd29f5d13a4fb7"
+  },
+  "amount": 900,
+  "type": "Room Charge",
+  "method": "Cash",
+  "status": "Success",
+  "createdAt": {
+    "$date": "2025-12-23T18:25:23.704Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T09:46:12.936Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694ae3b18b4ba2d62b3dc00b"
+  },
+  "user": {
+    "$oid": "6948f433f9a608691b2b877a"
+  },
+  "bookingId": {
+    "$oid": "694ae3828b4ba2d62b3dbfd5"
+  },
+  "amount": 900,
+  "type": "Room Charge",
+  "method": "Cash",
+  "status": "Success",
+  "createdAt": {
+    "$date": "2025-12-23T18:47:13.485Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T09:46:09.357Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694ae5748b4ba2d62b3dc073"
+  },
+  "user": {
+    "$oid": "693b4619e0057ca7c1aaf495"
+  },
+  "bookingId": {
+    "$oid": "694ae5458b4ba2d62b3dc045"
+  },
+  "amount": 8897,
+  "type": "Room Charge",
+  "method": "Cash",
+  "status": "Success",
+  "createdAt": {
+    "$date": "2025-12-23T18:54:44.084Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T09:46:03.815Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694ae6e499fad41ca4c296e0"
+  },
+  "user": {
+    "$oid": "693b4619e0057ca7c1aaf495"
+  },
+  "bookingId": {
+    "$oid": "694ae6cf99fad41ca4c296be"
+  },
+  "amount": 3999,
+  "type": "Room Charge",
+  "method": "Cash",
+  "status": "Success",
+  "createdAt": {
+    "$date": "2025-12-23T19:00:52.726Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T09:45:58.163Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694aea72189ea0f9dd50b4d2"
+  },
+  "user": {
+    "$oid": "693b4619e0057ca7c1aaf495"
+  },
+  "bookingId": {
+    "$oid": "694aea45189ea0f9dd50b49f"
+  },
+  "amount": 7998,
+  "type": "Room Charge",
+  "method": "Cash",
+  "status": "Success",
+  "createdAt": {
+    "$date": "2025-12-23T19:16:02.538Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T09:46:06.008Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694aee14189ea0f9dd50b550"
+  },
+  "user": {
+    "$oid": "693b4619e0057ca7c1aaf495"
+  },
+  "bookingId": {
+    "$oid": "694aee00189ea0f9dd50b52e"
+  },
+  "amount": 7998,
+  "type": "Room Charge",
+  "method": "Cash",
+  "status": "Success",
+  "createdAt": {
+    "$date": "2025-12-23T19:31:32.713Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T09:45:54.835Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694af11ba6b0222423aaf2f8"
+  },
+  "user": {
+    "$oid": "693b4619e0057ca7c1aaf495"
+  },
+  "bookingId": {
+    "$oid": "694af110a6b0222423aaf2de"
+  },
+  "amount": 7998,
+  "type": "Food Order: Mutton Sajji, Mutton Sajji",
+  "method": "Cash",
+  "status": "Success",
+  "createdAt": {
+    "$date": "2025-12-23T19:44:27.014Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T09:45:52.345Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694afc88485bb23137eba6d6"
+  },
+  "user": {
+    "$oid": "693b4619e0057ca7c1aaf495"
+  },
+  "bookingId": {
+    "$oid": "694af110a6b0222423aaf2de"
+  },
+  "amount": 4000,
+  "type": "Spa: Thai Massage (on 12/27/2025, 12:33:00 PM)",
+  "method": "Cash",
+  "status": "Success",
+  "createdAt": {
+    "$date": "2025-12-23T20:33:12.766Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T07:36:37.404Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694b8fbe9207bd24953f1633"
+  },
+  "user": {
+    "$oid": "694056af8cf9d4bd8346686a"
+  },
+  "bookingId": {
+    "$oid": "694b8fa59207bd24953f1611"
+  },
+  "amount": 7998,
+  "type": "Food Order: Mutton Sajji, Mutton Sajji",
+  "method": "Cash",
+  "status": "Success",
+  "createdAt": {
+    "$date": "2025-12-24T07:01:18.424Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T07:36:34.442Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694b8fec9207bd24953f164d"
+  },
+  "user": {
+    "$oid": "694056af8cf9d4bd8346686a"
+  },
+  "bookingId": {
+    "$oid": "694b8fa59207bd24953f1611"
+  },
+  "amount": 4000,
+  "type": "Spa: Thai Massage (on 12/25/2025, 12:01:00 PM)",
+  "method": "Cash",
+  "status": "Success",
+  "createdAt": {
+    "$date": "2025-12-24T07:02:04.929Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T07:21:44.240Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694ba30bb51d8f758afb556e"
+  },
+  "user": {
+    "$oid": "6948f3b6f9a608691b2b8777"
+  },
+  "bookingId": {
+    "$oid": "694b9d61b51d8f758afb5485"
+  },
+  "amount": 115200,
+  "type": "Final Settlement (Checkout)",
+  "method": "Cash",
+  "status": "Success",
+  "createdAt": {
+    "$date": "2025-12-24T08:23:39.739Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T08:23:39.739Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694ba39cb51d8f758afb55a9"
+  },
+  "user": {
+    "$oid": "6948f3b6f9a608691b2b8777"
+  },
+  "bookingId": {
+    "$oid": "694ba373b51d8f758afb558a"
+  },
+  "amount": 116000,
+  "type": "Final Settlement (Checkout)",
+  "method": "Online",
+  "status": "Success",
+  "createdAt": {
+    "$date": "2025-12-24T08:26:04.214Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T08:26:04.214Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694c50d1a520f0ba98802e7e"
+  },
+  "user": {
+    "$oid": "694c4543a520f0ba98802c29"
+  },
+  "bookingId": {
+    "$oid": "694c4d86a520f0ba98802d7b"
+  },
+  "amount": 400000,
+  "type": "Final Settlement (Checkout)",
+  "method": "Online",
+  "status": "Success",
+  "createdAt": {
+    "$date": "2025-12-24T20:45:05.524Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T20:45:05.524Z"
+  },
+  "__v": 0
+}]

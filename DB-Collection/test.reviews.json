@@ -1,0 +1,42 @@
+[{
+  "_id": {
+    "$oid": "694bb258eadaf19ce8dcbcf0"
+  },
+  "user": {
+    "$oid": "6948f433f9a608691b2b877a"
+  },
+  "room": {
+    "$oid": "694b9d22b51d8f758afb545f"
+  },
+  "rating": 5,
+  "comment": "Good Experience\n",
+  "isVisible": true,
+  "createdAt": {
+    "$date": "2025-12-24T09:28:56.407Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T09:28:56.407Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694c584ca520f0ba98802f90"
+  },
+  "user": {
+    "$oid": "694c4543a520f0ba98802c29"
+  },
+  "room": {
+    "$oid": "694953a6f94cd72776cc9f65"
+  },
+  "rating": 5,
+  "comment": "excellent",
+  "isVisible": true,
+  "createdAt": {
+    "$date": "2025-12-24T21:17:00.301Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T21:17:00.301Z"
+  },
+  "__v": 0
+}]

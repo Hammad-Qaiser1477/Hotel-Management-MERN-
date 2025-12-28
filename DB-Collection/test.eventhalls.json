@@ -1,0 +1,36 @@
+[{
+  "_id": {
+    "$oid": "694915b12bbd29f5d13a4fd7"
+  },
+  "name": "Royal Banquet",
+  "capacity": 300,
+  "pricePerDay": 200000,
+  "images": [
+    "https://images.unsplash.com/photo-1765568408601-481b13b02e71?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZXZlbnRzJTIwaGFsbHxlbnwwfHwwfHx8MA%3D%3D"
+  ],
+  "createdAt": {
+    "$date": "2025-12-22T09:56:01.521Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-22T09:56:01.521Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69495765f0b138d026ef1e24"
+  },
+  "name": "Sona chandi lawn",
+  "capacity": 1000,
+  "pricePerDay": 200000,
+  "images": [
+    "https://images.unsplash.com/photo-1746549855902-0028190ed877?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NjR8fGV2ZW50cyUyMGhhbGx8ZW58MHx8MHx8fDA%3D"
+  ],
+  "createdAt": {
+    "$date": "2025-12-22T14:36:21.354Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-22T14:38:24.693Z"
+  },
+  "__v": 0
+}]

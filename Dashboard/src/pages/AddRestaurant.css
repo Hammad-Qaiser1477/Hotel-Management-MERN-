@@ -1,0 +1,236 @@
+/* --- Page Layout --- */
+.form-container {
+    display: flex;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.form-content {
+    margin-left: 260px;
+    padding: 40px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* --- Main Card --- */
+.rest-card {
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    width: 100%;
+    max-width: 900px; /* Thoda aur chouda kiya */
+    border-top: 6px solid #ff7675; /* Salmon/Food Color */
+}
+
+.rest-card h2 {
+    margin-top: 0;
+    color: #2d3436;
+    border-bottom: 2px solid #f1f2f6;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* --- Input Groups --- */
+.form-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-weight: 600;
+    font-size: 13px;
+    color: #636e72;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.form-group input {
+    padding: 12px 15px;
+    border: 1px solid #dfe6e9;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #2d3436;
+    transition: all 0.3s ease;
+    background-color: #fff;
+}
+
+.form-group input:focus {
+    border-color: #ff7675;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(255, 118, 117, 0.1);
+}
+
+/* --- Menu Section Header --- */
+.menu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.menu-header h3 {
+    margin: 0;
+    color: #2d3436;
+    font-size: 18px;
+}
+
+.btn-add-item {
+    background-color: #00b894; /* Mint Green */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px; /* Pill shape */
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: transform 0.2s;
+}
+
+.btn-add-item:hover {
+    background-color: #019e7f;
+    transform: scale(1.05);
+}
+
+/* --- MENU GRID SYSTEM (The Professional Part) --- */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); /* Auto adjust columns */
+    gap: 20px;
+}
+
+/* --- Individual Dish Card --- */
+.menu-card {
+    background: #fff;
+    border: 1px solid #dfe6e9;
+    border-radius: 12px;
+    padding: 15px;
+    position: relative;
+    transition: box-shadow 0.3s;
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+.menu-card:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    border-color: #ff7675;
+}
+
+/* Image Preview Circle */
+.menu-img-preview {
+    width: 80px;
+    height: 80px;
+    border-radius: 10px;
+    background-color: #f1f2f6;
+    object-fit: cover;
+    border: 1px solid #eee;
+    flex-shrink: 0;
+}
+
+.menu-inputs {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.compact-input {
+    padding: 8px 10px;
+    border: 1px solid #eee;
+    border-radius: 6px;
+    font-size: 13px;
+    width: 100%;
+}
+
+.compact-input:focus {
+    border-color: #ff7675;
+    outline: none;
+}
+
+/* Trash Icon Button */
+.btn-remove-icon {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #ffecec;
+    color: #ff4757;
+    border: none;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    transition: 0.2s;
+}
+
+.btn-remove-icon:hover {
+    background: #ff4757;
+    color: white;
+}
+
+/* Empty State */
+.no-items {
+    text-align: center;
+    padding: 40px;
+    background: #fff9f9;
+    border: 2px dashed #ffcccb;
+    border-radius: 10px;
+    color: #e17055;
+    font-weight: 500;
+}
+
+/* --- Form Actions --- */
+.form-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #f1f2f6;
+}
+
+.submit-btn {
+    flex: 2;
+    background-color: #ff7675;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.submit-btn:hover { background-color: #d63031; }
+
+.cancel-btn {
+    flex: 1;
+    background-color: #dfe6e9;
+    color: #636e72;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.cancel-btn:hover { background-color: #b2bec3; }

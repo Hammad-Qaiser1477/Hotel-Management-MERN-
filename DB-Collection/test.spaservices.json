@@ -1,0 +1,32 @@
+[{
+  "_id": {
+    "$oid": "694afa9e485bb23137eba68c"
+  },
+  "name": "Thai Massage",
+  "description": "this is sample",
+  "duration": 40,
+  "price": 4000,
+  "createdAt": {
+    "$date": "2025-12-23T20:25:02.076Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-23T20:25:02.076Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694afabc485bb23137eba691"
+  },
+  "name": "Body Massage",
+  "description": "this is sample",
+  "duration": 30,
+  "price": 6000,
+  "createdAt": {
+    "$date": "2025-12-23T20:25:32.205Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-23T20:25:52.194Z"
+  },
+  "__v": 0
+}]

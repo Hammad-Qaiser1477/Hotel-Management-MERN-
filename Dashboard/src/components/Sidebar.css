@@ -1,0 +1,194 @@
+/* --- 1. Sidebar Container --- */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background-color: #1e293b; /* Professional Slate Grey (Not Pitch Black) */
+    color: #e2e8f0; /* Soft White text */
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    left: 0;
+    top: 0;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+    z-index: 1000;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* --- 2. Logo Section --- */
+.sidebar-logo {
+    padding: 24px;
+    background-color: #0f172a; /* Darker header for contrast */
+    border-bottom: 1px solid #334155;
+    text-align: center;
+}
+
+.sidebar-logo h2 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* --- 3. Menu Section --- */
+.sidebar-menu {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+/* Scrollbar styling (Subtle) */
+.sidebar-menu::-webkit-scrollbar {
+    width: 5px;
+}
+.sidebar-menu::-webkit-scrollbar-track {
+    background: transparent;
+}
+.sidebar-menu::-webkit-scrollbar-thumb {
+    background: #475569;
+    border-radius: 4px;
+}
+
+/* --- 4. Menu Labels (Categories) --- */
+.menu-label {
+    padding: 20px 15px 8px 15px;
+    font-size: 11px;
+    color: #94a3b8; /* Muted Blue-Grey */
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* --- 5. Menu Items (Links) --- */
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 15px;
+    color: #cbd5e1; /* Light Grey */
+    text-decoration: none;
+    font-size: 14px;
+    border-radius: 6px;
+    transition: all 0.2s ease-in-out;
+    border-left: 3px solid transparent; /* Invisible border for hover effect */
+}
+
+/* Decent Hover Effect */
+.menu-item:hover {
+    background-color: #334155; /* Slightly lighter slate */
+    color: #ffffff;
+    border-left: 3px solid #3b82f6; /* Professional Blue accent line */
+    transform: translateX(4px);
+}
+
+.menu-item svg {
+    font-size: 16px;
+    color: #94a3b8; /* Icon color muted */
+}
+
+.menu-item:hover svg {
+    color: #60a5fa; /* Icon lights up blue on hover */
+}
+
+/* --- 6. Footer Section --- */
+.sidebar-footer {
+    padding: 20px;
+    background-color: #0f172a;
+    border-top: 1px solid #334155;
+}
+
+.logout-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: transparent;
+    color: #f87171; /* Soft Red text */
+    border: 1px solid #7f1d1d; /* Dark Red Border */
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: all 0.2s;
+}
+
+.logout-btn:hover {
+    background-color: #7f1d1d;
+    color: white;
+    border-color: #7f1d1d;
+}
+
+/* --- 7. Modal (Popup) Clean Design --- */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(15, 23, 42, 0.6); /* Slate tint overlay */
+    backdrop-filter: blur(4px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.modal-content {
+    background: #ffffff; /* Clean White Box */
+    color: #1e293b; /* Dark text */
+    padding: 25px 30px;
+    border-radius: 8px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    animation: popIn 0.2s ease-out;
+}
+
+.modal-content h3 {
+    margin-top: 0;
+    color: #1e293b;
+    font-size: 18px;
+}
+
+.modal-content p {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.modal-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+.btn-cancel {
+    padding: 8px 16px;
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+}
+.btn-cancel:hover { background: #e2e8f0; }
+
+.btn-confirm {
+    padding: 8px 16px;
+    background: #ef4444; /* Standard Red */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+}
+.btn-confirm:hover { background: #dc2626; }
+
+@keyframes popIn {
+    from { transform: scale(0.95); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}

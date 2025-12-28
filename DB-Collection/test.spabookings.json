@@ -1,0 +1,92 @@
+[{
+  "_id": {
+    "$oid": "694c4b04a520f0ba98802d1f"
+  },
+  "user": {
+    "$oid": "694c4543a520f0ba98802c29"
+  },
+  "service": {
+    "$oid": "694afabc485bb23137eba691"
+  },
+  "date": {
+    "$date": "2025-12-27T00:00:00.000Z"
+  },
+  "time": "13:21",
+  "status": "Pending",
+  "createdAt": {
+    "$date": "2025-12-24T20:20:20.199Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T20:20:20.199Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694c4fd8a520f0ba98802e3b"
+  },
+  "user": {
+    "$oid": "694c4543a520f0ba98802c29"
+  },
+  "service": {
+    "$oid": "694afa9e485bb23137eba68c"
+  },
+  "date": {
+    "$date": "2025-12-26T00:00:00.000Z"
+  },
+  "time": "14:42",
+  "status": "Pending",
+  "createdAt": {
+    "$date": "2025-12-24T20:40:56.771Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T20:40:56.771Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694c53eba520f0ba98802f3c"
+  },
+  "user": {
+    "$oid": "694c4543a520f0ba98802c29"
+  },
+  "service": {
+    "$oid": "694afabc485bb23137eba691"
+  },
+  "date": {
+    "$date": "2025-12-26T00:00:00.000Z"
+  },
+  "time": "01:59 (Room: 222)",
+  "status": "Pending",
+  "createdAt": {
+    "$date": "2025-12-24T20:58:19.848Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T20:58:19.848Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694db4ba7012e20b3f015b6b"
+  },
+  "user": {
+    "$oid": "694db36a7012e20b3f015a4e"
+  },
+  "service": {
+    "$oid": "694afa9e485bb23137eba68c"
+  },
+  "date": {
+    "$date": "2025-12-27T00:00:00.000Z"
+  },
+  "time": "14:09 (Room: 222)",
+  "status": "Pending",
+  "createdAt": {
+    "$date": "2025-12-25T22:03:38.629Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-25T22:03:38.629Z"
+  },
+  "__v": 0
+}]

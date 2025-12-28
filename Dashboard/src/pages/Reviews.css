@@ -1,0 +1,109 @@
+.review-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 25px;
+}
+
+.review-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    border: 1px solid #eee;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s;
+}
+
+.review-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Header: User & Rating */
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icon-circle {
+    width: 40px;
+    height: 40px;
+    background-color: #f8f9fa;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555;
+    font-size: 18px;
+}
+
+.user-info h4 { margin: 0; color: #2d3436; font-size: 15px; }
+.user-info small { color: #999; font-size: 12px; }
+
+/* Comment Body */
+.review-body {
+    background-color: #fffcf2; /* Light Yellow tint */
+    padding: 15px;
+    border-radius: 8px;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.quote-icon {
+    color: #f1c40f;
+    opacity: 0.3;
+    font-size: 20px;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+.review-body p {
+    margin: 0;
+    padding-left: 20px;
+    color: #555;
+    font-size: 14px;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+/* Footer: Room & Delete */
+.review-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #f1f1f1;
+    padding-top: 15px;
+}
+
+.room-tag {
+    font-size: 12px;
+    background-color: #e3f2fd;
+    color: #1565c0;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.delete-icon {
+    background: none;
+    border: none;
+    color: #ff7675;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+.delete-icon:hover { color: #d63031; transform: scale(1.2); }

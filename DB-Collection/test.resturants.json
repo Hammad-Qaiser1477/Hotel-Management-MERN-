@@ -1,0 +1,93 @@
+[{
+  "_id": {
+    "$oid": "69499c2d040fcb0dbb21e4df"
+  },
+  "name": "Student Biryani",
+  "timings": "11:30 AM - 11:30 PM",
+  "menu": [
+    {
+      "itemName": "Chiclen biryani",
+      "price": 300,
+      "category": "Rice",
+      "image": "https://media.istockphoto.com/id/1058029096/photo/chicken-biryani.webp?a=1&b=1&s=612x612&w=0&k=20&c=jjPwycS_qHz52KYp4sNBXRy9gl6k4L8KXsN8b9En9fs=",
+      "_id": {
+        "$oid": "69499c2d040fcb0dbb21e4e0"
+      }
+    },
+    {
+      "itemName": "Beef Pulao",
+      "price": 450,
+      "category": "Rice",
+      "image": "https://media.istockphoto.com/id/2239618839/photo/rice-is-the-staple-and-meals-are-often-served-on-banana-leaves.webp?a=1&b=1&s=612x612&w=0&k=20&c=WWXSs21dRpO6rwpn_760j2LVfzYiuOyrD09dd9UZNOk=",
+      "_id": {
+        "$oid": "69499c2d040fcb0dbb21e4e1"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-12-22T19:29:49.606Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-22T19:29:49.606Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6949a9f5a6eadce7e80bbe25"
+  },
+  "name": "Hot N Roll",
+  "timings": "6:45 AM - 2:30 PM",
+  "menu": [
+    {
+      "itemName": "Chiclen biryani",
+      "price": 400,
+      "category": "Rice",
+      "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YmlyeWFuaXxlbnwwfHwwfHx8MA%3D%3D",
+      "_id": {
+        "$oid": "6949a9f5a6eadce7e80bbe26"
+      }
+    },
+    {
+      "itemName": "Chiken Tikka (chest)",
+      "price": 599,
+      "category": "BBQ",
+      "image": "https://media.istockphoto.com/id/2184998324/photo/tandoori-chicken-breast-with-salad-and-chutney-sauce-served-in-plate-isolated-on-grey.webp?a=1&b=1&s=612x612&w=0&k=20&c=4LQ0HwEEz3AJ2jwTomzBqPu4x_uHFhLZxfZVWCGJT84=",
+      "_id": {
+        "$oid": "6949ac21a6eadce7e80bbe6f"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-12-22T20:28:37.623Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-22T20:37:53.270Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6949acd2a6eadce7e80bbe8e"
+  },
+  "name": "Balochistan Sajji",
+  "timings": "4:45 AM - 3:45 PM",
+  "menu": [
+    {
+      "itemName": "Mutton Sajji",
+      "price": 3999,
+      "category": "Meat",
+      "image": "https://media.istockphoto.com/id/465150864/photo/five-roaster-lamb-ribs-with-herbs.webp?a=1&b=1&s=612x612&w=0&k=20&c=xR24b7jBzUPY1XEDT9pwnO3evPPzdiP0-OzNylPlvVI=",
+      "_id": {
+        "$oid": "6949acd2a6eadce7e80bbe8f"
+      }
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-12-22T20:40:50.789Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-22T20:40:50.789Z"
+  },
+  "__v": 0
+}]

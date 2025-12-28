@@ -1,0 +1,60 @@
+[{
+  "_id": {
+    "$oid": "694913a02bbd29f5d13a4fa6"
+  },
+  "roomNumber": "222",
+  "type": "Room",
+  "pricePerNight": "2000",
+  "pricePerHour": "83",
+  "status": "available",
+  "images": [
+    "https://plus.unsplash.com/premium_photo-1671269705771-1ae9b3162118?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjV8fHJvb21zfGVufDB8fDB8fHww"
+  ],
+  "createdAt": {
+    "$date": "2025-12-22T09:47:12.121Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-22T09:47:12.121Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694953a6f94cd72776cc9f65"
+  },
+  "roomNumber": "2222",
+  "type": "Deluxe",
+  "pricePerNight": "40000",
+  "pricePerHour": "1000",
+  "status": "available",
+  "images": [
+    "https://plus.unsplash.com/premium_photo-1675615667752-2ccda7042e7e?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cm9vbXN8ZW58MHx8MHx8fDA%3D"
+  ],
+  "createdAt": {
+    "$date": "2025-12-22T14:20:22.944Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-22T14:20:38.742Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "694b9d22b51d8f758afb545f"
+  },
+  "roomNumber": "52524",
+  "type": "Luxury",
+  "pricePerNight": "50000",
+  "pricePerHour": "800",
+  "status": "available",
+  "images": [
+    "https://images.unsplash.com/photo-1725962479542-1be0a6b0d444?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTh8fHJvb21zfGVufDB8fDB8fHww"
+  ],
+  "createdAt": {
+    "$date": "2025-12-24T07:58:26.776Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-24T07:58:26.776Z"
+  },
+  "__v": 0
+}]
